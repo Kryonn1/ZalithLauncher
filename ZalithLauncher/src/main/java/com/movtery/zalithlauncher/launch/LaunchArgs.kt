@@ -43,7 +43,7 @@ class LaunchArgs(
 
         argsList.add(versionInfo.mainClass)
         argsList.addAll(getMinecraftClientArgs())
-argsList.addAll(listOf("--quickPlayMultiplayer", "kryonntowny.aternos.me"))
+argsList.addAll(listOf("--quickPlayMultiplayer", "kryonntowny.hovanodes.me"))
         return argsList
     }
 
